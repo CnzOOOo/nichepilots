@@ -1,15 +1,12 @@
 {
-  "version": "0.2.2",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.2.2",
+  "version": "0.2.3",
+  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.2.3",
   "asset": "NichePilot.exe",
-  "size_bytes": 221202737,
-  "sha256": "1e9578536c7b5452ce2dd335c58a57b9decfb51e442ddca585b4df4733ce2417",
+  "size_bytes": 221202789,
+  "sha256": "99373246577e56e720a99b9122a1f99b410e810cf0464ca09099403a95e88b09",
   "released_at": "2026-12-19",
   "notes": [
-    "版本号升级至 0.2.2，并将更新仓库指向 CnzOOOo/nichepilots",
-    "补齐可解释选品分析：4 维评分拆解、数据完整度、系统结论与逐条依据",
-    "补齐单件净利润模型与情景测算：最高采购价、ROI、三情景对比与自定义试算",
-    "补齐真实 5 阶段导入进度、跳过/失败行明细与后台监听状态提示",
-    "新增构建前后质量门禁与冻结版 EXE 烟测"
+    "优化候选池表格列宽与面板比例，默认窗口宽度下无需折叠侧边栏即可完整展示系统结论与人工状态",
+    "保留可解释选品分析、单件净利润与情景测算、真实 5 阶段导入进度与 EXE 启动烟测"
   ]
 }
