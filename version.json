@@ -1,12 +1,13 @@
 {
-  "version": "0.2.3",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.2.3",
+  "version": "0.2.4",
+  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.2.4",
   "asset": "NichePilot.exe",
-  "size_bytes": 221202789,
-  "sha256": "99373246577e56e720a99b9122a1f99b410e810cf0464ca09099403a95e88b09",
+  "size_bytes": 221204881,
+  "sha256": "c51170814269d23fdd1883b9cc20d0ae96ccef705c8e8aacc5006480b9c51b35",
   "released_at": "2026-12-19",
   "notes": [
-    "优化候选池表格列宽与面板比例，默认窗口宽度下无需折叠侧边栏即可完整展示系统结论与人工状态",
-    "保留可解释选品分析、单件净利润与情景测算、真实 5 阶段导入进度与 EXE 启动烟测"
+    "重设计工作台：导入区折叠收进顶栏，首屏聚焦全宽 8 列候选池",
+    "新增右侧宽幅滑出分析抽屉，支持左边缘拖动调宽（限幅 520px–1080px，记忆宽度、双击复位）与 ↑/↓/Esc 键盘操作",
+    "分析抽屉采用固定决策头 + 3 个焦点 Tab（核心结论与评分 / 利润核算与情景 / 补充数据与记录）"
   ]
 }
