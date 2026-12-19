@@ -1,13 +1,13 @@
 {
-  "version": "0.2.4",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.2.4",
+  "version": "0.2.5",
+  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.2.5",
   "asset": "NichePilot.exe",
-  "size_bytes": 221204881,
-  "sha256": "c51170814269d23fdd1883b9cc20d0ae96ccef705c8e8aacc5006480b9c51b35",
+  "size_bytes": 221209289,
+  "sha256": "a52cb6a5aa613fec947163dd677e2b39109e27bf5efde98075152c4e6107ef0e",
   "released_at": "2026-12-19",
   "notes": [
-    "重设计工作台：导入区折叠收进顶栏，首屏聚焦全宽 8 列候选池",
-    "新增右侧宽幅滑出分析抽屉，支持左边缘拖动调宽（限幅 520px–1080px，记忆宽度、双击复位）与 ↑/↓/Esc 键盘操作",
-    "分析抽屉采用固定决策头 + 3 个焦点 Tab（核心结论与评分 / 利润核算与情景 / 补充数据与记录）"
+    "修复侧边栏收缩恢复交互并将标准线条折叠 SVG 按钮固定至左上角标题栏",
+    "参考 Kettu 将使用须知与设置统一收至侧边栏底部，并移除底部冗余更新入口",
+    "重做使用须知与更新诊断页面排版，统一全站白底轻阴影与 Kettu 按钮/开关/分段筛选控件细节"
   ]
 }
