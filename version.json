@@ -1,14 +1,18 @@
 {
-  "version": "0.4.0",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.4.0",
-  "asset": "NichePilot.exe",
-  "size_bytes": 181927517,
-  "sha256": "4c2dfda3ee253d5676c2e8a457cede1c0e79a2967fcaea7844ebd76b8cbd2d3f",
-  "released_at": "2026-12-21",
-  "notes": [
-    "整合 v0.3.0 全站多站点（US/UK/DE/CA）本地会话一键巡检、600px 高清主图、中英双语、7 重排雷与可视化每日早报",
-    "新增极速 1688 核价沙盘（自动套用 9 大品类财务模板，仅填拿货价 ¥ 实时出净利/ROI）、1688 以图搜货与批发报价自动回填",
-    "升级深度尽调（清洗 AC 噪点、补齐供需比与真实差评、支持批量排队尽调），新增重点跟踪 ASIN 轻量盯盘队列",
-    "新增细分赛道 Top 20 竞争格局卡、同父体变体销量拆解与专利/商标/合规认证半自动初筛（同步写入 A4 立项一页纸）"
-  ]
+    "size_bytes":  181927517,
+    "release_url":  "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.4.0",
+    "zip_size_bytes":  182598369,
+    "version":  "0.4.0",
+    "zip_asset":  "NichePilot-win64.zip",
+    "notes":  [
+                  "整合 v0.3.0 全站多站点（US/UK/DE/CA）本地会话一键巡检、600px 高清主图、中英双语、7 重排雷与可视化每日早报",
+                  "新增极速 1688 核价沙盘（自动套用 9 大品类财务模板，仅填拿货价 ¥ 实时出净利/ROI）、1688 以图搜货与批发报价自动回填",
+                  "升级深度尽调（清洗 AC 噪点、补齐供需比与真实差评、支持批量排队尽调），新增重点跟踪 ASIN 轻量盯盘队列",
+                  "新增细分赛道 Top 20 竞争格局卡、同父体变体销量拆解与专利/商标/合规认证半自动初筛（同步写入 A4 立项一页纸）",
+                  "线上更新统一提供秒开版 NichePilot-win64.zip（update.ps1 优先拉取并校验 SHA-256，与本地 dist/ 完全一致）"
+              ],
+    "sha256":  "4c2dfda3ee253d5676c2e8a457cede1c0e79a2967fcaea7844ebd76b8cbd2d3f",
+    "asset":  "NichePilot.exe",
+    "released_at":  "2026-12-21",
+    "zip_sha256":  "d74ff766c10da06fb363d6023c9dee32b031981bb4e206b18fa58a59c8f291e4"
 }
