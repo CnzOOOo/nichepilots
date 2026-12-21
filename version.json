@@ -1,20 +1,20 @@
 {
-  "version": "0.6.1",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.6.1",
+  "version": "0.7.0",
+  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.7.0",
   "zip_asset": "NichePilot-win64.zip",
-  "zip_size_bytes": 182667259,
-  "zip_sha256": "ca5c0280075d5fcf57cc6b84df55d4b3dc2d237ed09d187ee7e32a8fd621db0a",
+  "zip_size_bytes": 182709514,
+  "zip_sha256": "3d6a42a95f12b594622bd0451898526f9b30591a1e993c8dffda2ac868f995d3",
   "asset": "NichePilot.exe",
-  "size_bytes": 181997581,
-  "sha256": "678d260495b1fe7cc315f6623dc5ca35c44699030ceec26be19c82aa189edb96",
-  "rules_version": "0.6.0.1",
+  "size_bytes": 182042368,
+  "sha256": "c90a6c270bb6545412a817518481ec12c57f27bd96ca993e1ab7fc9619f7b2ef",
+  "rules_version": "0.7.0.1",
   "rules_url": "https://raw.githubusercontent.com/CnzOOOo/nichepilots/main/scraper_rules.json",
-  "rules_sha256": "a5dff8158aa5703acd41cdd3241de1fe40b93056d667870f45e2c7d3cd4f26b5",
+  "rules_sha256": "aa144aed66d9a8ff1099c8425711040d0c3a20177d2c8644c37fdfba0c0df9c8",
   "released_at": "2026-12-21",
   "notes": [
-    "修复翻译漏翻（并发防抖丢任务、德语源语言检测、脏缓存拦截、补全 US/UK/DE/CA 离线类目字典与下拉框/早报/变体双语）",
-    "自动巡检同步浏览器升级为独立顶层任务栏窗口，支持最小化一键恢复（bring_to_front）、八方向边缘缩放与状态胶囊唤回",
-    "重构「今日早报」弹窗消除打开及卡片/纯文本切换闪烁（移除 backdrop-filter、固定高度与先拉取后渲染）",
-    "未配置 Keepa/Rainforest API Key 时静默跳过调度不再刷 P0 告警，并支持顶部横幅一键关闭全部告警"
+    "全量评论深度解析：支持读取全部 1-5★ 好评/差评与维度总结，输出产品核心优势、工厂改款建议与综合改款总方案",
+    "官方平台专利/商标/合规认证自动化核查：一键直查 Google Patents、US CPSC 安全召回与 US openFDA，附各站点官方商标与 FCC 直达入口",
+    "核心流量词与长尾精准词分层（扩量至 80 词）：自动识别蓝海长尾词、输出 CR3 垄断度解读并全量中英双语翻译",
+    "选品清单永久收藏功能：支持「★ 我的收藏」专属看板与快照保留，重跑分析或掉榜永不丢失"
   ]
 }
