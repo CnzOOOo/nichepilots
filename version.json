@@ -1,20 +1,20 @@
 {
-  "version": "0.7.0",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.7.0",
+  "version": "0.8.0",
+  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.8.0",
   "zip_asset": "NichePilot-win64.zip",
-  "zip_size_bytes": 182709514,
-  "zip_sha256": "3d6a42a95f12b594622bd0451898526f9b30591a1e993c8dffda2ac868f995d3",
+  "zip_size_bytes": 182792503,
+  "zip_sha256": "42aa5985385b05b937c4afc50c18a23e0f641ecea81328db33c0db4a9fb25687",
   "asset": "NichePilot.exe",
-  "size_bytes": 182042368,
-  "sha256": "c90a6c270bb6545412a817518481ec12c57f27bd96ca993e1ab7fc9619f7b2ef",
+  "size_bytes": 182123094,
+  "sha256": "aa467d8015105d69e0f28bfd5e33254034fc2513c0988802d21d8378c30fcf63",
   "rules_version": "0.7.0.1",
   "rules_url": "https://raw.githubusercontent.com/CnzOOOo/nichepilots/main/scraper_rules.json",
   "rules_sha256": "aa144aed66d9a8ff1099c8425711040d0c3a20177d2c8644c37fdfba0c0df9c8",
   "released_at": "2026-12-21",
   "notes": [
-    "全量评论深度解析：支持读取全部 1-5★ 好评/差评与维度总结，输出产品核心优势、工厂改款建议与综合改款总方案",
-    "官方平台专利/商标/合规认证自动化核查：一键直查 Google Patents、US CPSC 安全召回与 US openFDA，附各站点官方商标与 FCC 直达入口",
-    "核心流量词与长尾精准词分层（扩量至 80 词）：自动识别蓝海长尾词、输出 CR3 垄断度解读并全量中英双语翻译",
-    "选品清单永久收藏功能：支持「★ 我的收藏」专属看板与快照保留，重跑分析或掉榜永不丢失"
+    "全新「✦ 智能体 Bot」三栏交互指挥中心：内置 @scout 巡检侦察、@analyst 尽调核价、@watch 盯盘异动三位协同 Bot，配备 ROLE.md、三层长期记忆、定时例行任务与工作账本",
+    "交互式自动巡检与行内交付卡：支持自然语言按站点触发同步浏览器巡检（遇登录/验证码严格暂停并弹出人工接管卡），行内交付精选黑马卡、可拖动 1688 拿货价滑块的实时净利沙盘卡、专利/评论/异动/早报卡",
+    "双模推理引擎：默认内置免 Key 引擎开箱即用，可选接入 DeepSeek / OpenAI 兼容 / 本地 Ollama / Anthropic Claude 执行真实 LLM Tool-Calling",
+    "标准 MCP stdio 服务端：支持 python -m nichepilot.mcp_server 暴露 14 个标准工具与 2 个实时资源，界面一键复制 MCP 接入配置 JSON"
   ]
 }
