@@ -1,18 +1,20 @@
 {
-  "version": "0.5.0",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.5.0",
+  "version": "0.6.0",
+  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.6.0",
   "zip_asset": "NichePilot-win64.zip",
-  "zip_size_bytes": 182633321,
-  "zip_sha256": "863483829a5612af2a95be53fb0ba3c8124e4afb891ad4a77d021b38a44d7958",
+  "zip_size_bytes": 182652509,
+  "zip_sha256": "8548484ed6c56c3053986d9d366e2eda6a78849bb0ea38979c3bb40c89af6fdb",
   "asset": "NichePilot.exe",
-  "size_bytes": 181964081,
-  "sha256": "ed7eceb165d8966d63a7e1fa73c0ecb4d8e9bcb55b17fea60c1b0d5fee4b3719",
+  "size_bytes": 181986246,
+  "sha256": "0293dd50eab5efe3da6aed97565247cc4308df3e145a7703c6ef6cd5e0037ec6",
+  "rules_version": "0.6.0.1",
+  "rules_url": "https://raw.githubusercontent.com/CnzOOOo/nichepilots/main/scraper_rules.json",
+  "rules_sha256": "a5dff8158aa5703acd41cdd3241de1fe40b93056d667870f45e2c7d3cd4f26b5",
   "released_at": "2026-12-21",
   "notes": [
-    "收紧选品漏斗与评分结论口径（对齐 AMZ 自营、评论壁垒、最低客单与真实净利门槛），显著降低假阳性推荐",
-    "打通尽调 CPC 广告双阶段净利联动（同屏对比新品推广期与成熟稳定期单件净利，支持一键代入广告费）",
-    "新增实测包装尺寸 FBA 分段与体积重防坑器（支持 US/UK/DE/CA 四站外箱实测，自动预警大件溢价与体积重惩罚）",
-    "新增客户端应用内一键热更新（后台下载 NichePilot-win64.zip、SHA-256 校验并带回滚保护自动重启升级）",
-    "新增采集器 DOM 提取健康自检卡片与发布前 JS 语法/版本零漂移门禁"
+    "爬虫规则外置与热配置化：抽离 7 段核心抓取脚本并支持客户端一键同步 scraper_rules.json 热补丁（SHA-256 校验、免重启生效与 DOM 告警自动熔断回退）",
+    "新增自动入盯盘滚动观察队列：巡检后自动纳管高分黑马/痛点改良品进入 14 天观察期，支持到期自动清理及一键转为长期盯盘",
+    "新增 3 类高价值跨天时序异动：头部竞品断货补位机会、持续降价价格战预警与跟卖突增警报",
+    "修复重点盯盘脚本常量引用缺陷并将盯盘间隔随机化至 3.5-6.5s，升级版本号比较器支持 4 段规则版本号"
   ]
 }
