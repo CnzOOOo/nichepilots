@@ -1,20 +1,17 @@
 {
-  "version": "2.0.0",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v2.0.0",
-  "asset": "NichePilot_2.0.0_x64-setup.exe",
-  "size_bytes": 14368672,
-  "sha256": "cfce5f9efd9329d8766bd0c0d21294d80ab240e658323ed1a98cbfdeae8a2b45",
-  "msi_asset": "NichePilot_2.0.0_x64_en-US.msi",
-  "msi_size_bytes": 16101376,
-  "msi_sha256": "dd811147176c43246ce23dc1eb7eb9ab7ec9546539403b69fd266eccd1363687",
-  "rules_version": "0.7.0.1",
-  "rules_url": "https://raw.githubusercontent.com/CnzOOOo/nichepilots/main/scraper_rules.json",
-  "rules_sha256": "aa144aed66d9a8ff1099c8425711040d0c3a20177d2c8644c37fdfba0c0df9c8",
-  "released_at": "2026-12-29",
-  "notes": [
-    "全新 Tauri 2 + Rust 原生桌面架构：内置免 Python 冻结 Sidecar（SHA-256 签名封包），安装包体积 ~13.70 MiB，开箱即用",
-    "全新双轨工作台与 Porcelain Light / Obsidian Dark 双主题：支持总控主页、选品资产库 4 视图、单品深度尽调抽屉（5D 封顶 100 与统一净利率口径）、市场中心与设置中心",
-    "外部选品数据平台接入基座：预留系统凭据库安全槽位并支持运行期热注入，内置卖家精灵、Helium 10、Keepa 与 Jungle Scout 适配器及 MCP 工具清单哈希校验",
-    "高安全运行与合规保障：系统凭据库加密隔离敏感密钥、宿主原生二次确认弹窗、不可变审计记录与一键应急停止出站通道"
-  ]
+    "version":  "2.0.0",
+    "release_url":  "https://github.com/CnzOOOo/nichepilots/releases/tag/v2.0.0",
+    "asset":  "NichePilot_2.0.0_x64-setup.exe",
+    "size_bytes":  14368672,
+    "sha256":  "cfce5f9efd9329d8766bd0c0d21294d80ab240e658323ed1a98cbfdeae8a2b45",
+    "msi_asset":  "NichePilot_2.0.0_x64_en-US.msi",
+    "msi_size_bytes":  16101376,
+    "msi_sha256":  "dd811147176c43246ce23dc1eb7eb9ab7ec9546539403b69fd266eccd1363687",
+    "released_at":  "2026-12-29",
+    "notes":  [
+                  "全新 Tauri 2 + Rust 原生桌面架构：内置免 Python 冻结 Sidecar（SHA-256 签名封包），安装包体积 ~13.70 MiB，开箱即用",
+                  "全新双轨工作台与 Porcelain Light / Obsidian Dark 双主题：支持总控主页、选品资产库 4 视图、单品深度尽调抽屉（5D 封顶 100 与统一净利率口径）、市场中心与设置中心",
+                  "外部选品数据平台接入基座：预留系统凭据库安全槽位并支持运行期热注入，内置卖家精灵、Helium 10、Keepa 与 Jungle Scout 适配器及 MCP 工具清单哈希校验",
+                  "高安全运行与合规保障：系统凭据库加密隔离敏感密钥、宿主原生二次确认弹窗、不可变审计记录与一键应急停止出站通道"
+              ]
 }
