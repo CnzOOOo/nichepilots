@@ -1,20 +1,20 @@
 {
-  "version": "0.9.0",
-  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v0.9.0",
-  "zip_asset": "NichePilot-win64.zip",
-  "zip_size_bytes": 182827221,
-  "zip_sha256": "c2d7b0301d46b1585c235322bbf7f6fd402ac68a9916afa00edf837d0f6deda5",
-  "asset": "NichePilot.exe",
-  "size_bytes": 182157146,
-  "sha256": "736772110515e96c9d4797741115833d09e002d1fe6eb1ac38b362ca2c7160c4",
+  "version": "2.0.0",
+  "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v2.0.0",
+  "asset": "NichePilot_2.0.0_x64-setup.exe",
+  "size_bytes": 14342678,
+  "sha256": "0fd183b1a879c63ae39de9267ee816832d6552a5eec6351f5f3eb48b35611700",
+  "msi_asset": "NichePilot_2.0.0_x64_en-US.msi",
+  "msi_size_bytes": 16093184,
+  "msi_sha256": "2d7d1242c358dae059a33fdf1a3a7eb759987ba16872b261991b1dfe3421dbf1",
   "rules_version": "0.7.0.1",
   "rules_url": "https://raw.githubusercontent.com/CnzOOOo/nichepilots/main/scraper_rules.json",
   "rules_sha256": "aa144aed66d9a8ff1099c8425711040d0c3a20177d2c8644c37fdfba0c0df9c8",
-  "released_at": "2026-12-21",
+  "released_at": "2026-12-29",
   "notes": [
-    "全新 Agent-First 极简工作台与统一紫藤雾纸视觉体系：38px 极简顶栏、居中浮动胶囊输入框（内置品牌 Logo Harness 账号/模型/思考深度/站点切换）与右侧纯业务双栏画板",
-    "两层 Harness 引擎检测与多账号限额接力：原生支持 Google Antigravity / Claude Code / OpenAI Codex / OpenCode / 本地 Ollama 的程序路径、OAuth 授权指定、一键终端登录与遇限额自动切同模型备用账号",
-    "居中毛玻璃设置弹窗与新版「新建选品 Bot」弹窗：集中收口 Harness、多账号接力、MCP 与同步方案、财务底线与热更新",
-    "3 合 1 精简选品资产库（精选池 / 永久收藏 / 异动盯盘）与深度尽调抽屉「发送给 @analyst ↗」一键回流对话"
+    "全新 Tauri 2 + Rust 原生桌面架构：内置免 Python 冻结 Sidecar，安装包体积由 182 MB 大幅缩减至 ~13.7 MB，开箱即用",
+    "全新双轨工作台与 Porcelain Light / Obsidian Dark 双主题：支持总控主页、选品资产库 4 视图、单品深度尽调抽屉、市场中心、用量统计与居中设置中心",
+    "外部选品数据平台接入基座：预留系统凭据库安全槽位并支持运行期热注入，内置卖家精灵、Helium 10、Keepa 与 Jungle Scout 适配器及 MCP 工具清单哈希校验",
+    "高安全运行与合规保障：系统凭据库加密隔离敏感密钥、宿主原生二次确认弹窗、不可变审计记录与一键应急停止出站通道"
   ]
 }
