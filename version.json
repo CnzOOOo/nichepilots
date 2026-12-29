@@ -2,16 +2,16 @@
   "version": "2.0.0",
   "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v2.0.0",
   "asset": "NichePilot_2.0.0_x64-setup.exe",
-  "size_bytes": 14378928,
-  "sha256": "c064148b34de8443c40ccccb64dd01331fad239f97ca50a192c94e6fc67ea42f",
+  "size_bytes": 14385784,
+  "sha256": "2856de6c07420ee4c9444d0cc7d6e8a59c1c3922d481d81729a600a908fc29d4",
   "msi_asset": "NichePilot_2.0.0_x64_en-US.msi",
-  "msi_size_bytes": 16109568,
-  "msi_sha256": "16d9c837491bc68af4e192d6a658282e5f54bdf07408d94c8334e59686efa8c0",
+  "msi_size_bytes": 16113664,
+  "msi_sha256": "d5fc88f94e83003e31ce4609ab1954fa4b40b29afe6aa2750caf67ada032eee7",
   "released_at": "2026-12-29",
   "notes": [
-    "全新 Tauri 2 + Rust 原生桌面架构：内置免 Python 冻结 Sidecar（SHA-256 签名封包），安装包体积 ~13.71 MiB，开箱即用",
-    "全新双轨工作台与 Porcelain Light / Obsidian Dark 双主题：新增 v2.2 双层新建任务浮窗（支持数据分级 L0/L1/L2、站点、类目与本地/外部数据源选择及可执行工作流），配齐选品资产库 4 视图与单品深度尽调抽屉",
-    "外部选品数据平台接入基座：预留系统凭据库安全槽位并支持运行期热注入，内置卖家精灵、Helium 10、Keepa 与 Jungle Scout 适配器及 MCP 工具清单哈希校验",
-    "高安全运行与合规保障：系统凭据库加密隔离敏感密钥、宿主原生二次确认弹窗、不可变审计记录与一键应急停止出站通道"
+    "全新 Tauri 2 + Rust 原生桌面架构：内置免 Python 冻结 Sidecar（SHA-256 签名封包），安装包体积 ~13.72 MiB，开箱即用",
+    "全新双轨工作台与 Porcelain Light / Obsidian Dark 双主题：支持 v2.2 双层新建任务浮窗（数据分级 L0/L1/L2、站点、类目与外部数据源路由），内置一键清空选品库与完整空态支持",
+    "外部选品与模型密钥系统凭据库热同步：系统凭据库同时热注入外部选品数据平台（卖家精灵/Helium 10/Keepa/Jungle Scout）与模型服务商（DeepSeek/OpenAI/Anthropic）密钥至运行内存",
+    "高安全运行与热更新兼容：支持 SHA-256 验签后的签名安装包平滑升级、宿主原生二次确认弹窗、不可变审计记录与一键应急停止出站通道"
   ]
 }
