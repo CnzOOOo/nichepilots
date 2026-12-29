@@ -2,16 +2,16 @@
   "version": "2.0.0",
   "release_url": "https://github.com/CnzOOOo/nichepilots/releases/tag/v2.0.0",
   "asset": "NichePilot_2.0.0_x64-setup.exe",
-  "size_bytes": 14385784,
-  "sha256": "2856de6c07420ee4c9444d0cc7d6e8a59c1c3922d481d81729a600a908fc29d4",
+  "size_bytes": 14514408,
+  "sha256": "e6a2967f2455ca205bf1724f3101539d65a75c95306d40edb1fc3c683277d1a2",
   "msi_asset": "NichePilot_2.0.0_x64_en-US.msi",
-  "msi_size_bytes": 16113664,
-  "msi_sha256": "d5fc88f94e83003e31ce4609ab1954fa4b40b29afe6aa2750caf67ada032eee7",
+  "msi_size_bytes": 16244736,
+  "msi_sha256": "8f889a683dfbca972b4147039b0e578c318be6dc467d0f88d71c96fa3515962a",
   "released_at": "2026-12-29",
   "notes": [
-    "全新 Tauri 2 + Rust 原生桌面架构：内置免 Python 冻结 Sidecar（SHA-256 签名封包），安装包体积 ~13.72 MiB，开箱即用",
-    "全新双轨工作台与 Porcelain Light / Obsidian Dark 双主题：支持 v2.2 双层新建任务浮窗（数据分级 L0/L1/L2、站点、类目与外部数据源路由），内置一键清空选品库与完整空态支持",
-    "外部选品与模型密钥系统凭据库热同步：系统凭据库同时热注入外部选品数据平台（卖家精灵/Helium 10/Keepa/Jungle Scout）与模型服务商（DeepSeek/OpenAI/Anthropic）密钥至运行内存",
-    "高安全运行与热更新兼容：支持 SHA-256 验签后的签名安装包平滑升级、宿主原生二次确认弹窗、不可变审计记录与一键应急停止出站通道"
+    "全新 Tauri 2 + Rust 原生桌面框架，内置免 Python 独立 Sidecar（Windows Authenticode SHA-256 签名，开箱即用）",
+    "全栈安全与稳定性加固（Batch 1–3）：OS 原生钥匙串持久化与多服务商热同步、Sidecar 端口隔离与父进程防孤儿退出、V1.9 控制面与沙箱边界强化、SSRF/CRLF/命令注入防护",
+    "选品分析与工作台全面修复：多币种 USD 折算与 1688 红线对齐、SP-API 全量 20 条分片采集、欧式小数与科学计数法解析、立项简报翻译超时保护、自定义 Bot 持久化与日志路径统一",
+    "遵循 NichePilot v2.2 设计规范：Porcelain Light / Obsidian Dark 双主题与 400/500/700 字重体系，全站 28 处下拉控件统一升级为主题化 NpSelect"
   ]
 }
